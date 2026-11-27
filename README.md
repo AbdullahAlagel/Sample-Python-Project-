@@ -1,2 +1,2 @@
-# Sample-Python-Project-
-Reservation System
+# Python-Project-
+eservation System
